@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AYHAM_OS // PROTOCOL 2027 — كل عام وأنت بخير يا أيهم</title>
+  <meta name="description" content="مهمة تفاعلية ولعبة خاصة بمناسبة يوم ميلاد أيهم حمّاد (@a_iqi202) — Builder & Documenter" />
+  <meta name="theme-color" content="#0B0B0C" />
+
+  <!-- Open Graph & Twitter Card for rich link previews on WhatsApp / Telegram / Instagram DM -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://7m8ly.github.io/ayham-lvl20/" />
+  <meta property="og:title" content="⚡ AYHAM_OS // SECRET PROTOCOL 2027" />
+  <meta property="og:description" content="تم رصد ملف مشفّر خاص بـ @a_iqi202... افتح الرابط وكمّل المهمة!" />
+  <meta property="og:image" content="https://7m8ly.github.io/ayham-lvl20/assets/ahm.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="⚡ AYHAM_OS // SECRET PROTOCOL 2027" />
+  <meta name="twitter:description" content="تم رصد ملف مشفّر خاص بـ @a_iqi202... افتح الرابط وكمّل المهمة!" />
+  <meta name="twitter:image" content="https://7m8ly.github.io/ayham-lvl20/assets/ahm.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Starfield + Fireworks Layer -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Top Persistent HUD Bar -->
+  <header class="top-hud">
+    <div class="hud-brand" dir="ltr">
+      <span class="pulse-dot"></span>
+      <span class="mono">AYHAM_OS</span>
+      <span class="hud-ver mono">v2027.01</span>
+    </div>
+
+    <div class="hud-steps" aria-label="تقدّم المهمة">
+      <span class="step-pill active" id="pillStage1">01 TERMINAL</span>
+      <span class="step-sep">›</span>
+      <span class="step-pill" id="pillStage2">02 MISSION</span>
+      <span class="step-sep">›</span>
+      <span class="step-pill" id="pillStage3">03 LEVEL UP</span>
+    </div>
+
+    <button id="muteBtn" class="hud-btn" type="button" title="تشغيل/كتم الصوت">
+      <span id="muteIcon">🔊</span>
+      <span class="hud-btn-text">الصوت</span>
+    </button>
+  </header>
+
+  <!-- =========================================================
+       STAGE 1: TERMINAL BOOT + «فكّر كمبرمج» LOCK CHALLENGE
+       ========================================================= -->
+  <main id="stageTerminal" class="stage active">
+    <section class="terminal-shell">
+      <div class="terminal-header" dir="ltr">
+        <div class="term-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="term-title mono">root@baghdad-uob:~/ayham_protocol_2027</div>
+        <button id="skipBootBtn" class="term-skip mono" type="button">SKIP &gt;&gt;</button>
+      </div>
+
+      <div class="terminal-body">
+        <div id="terminalLog" class="terminal-log mono" dir="ltr"></div>
+
+        <!-- Step 1B: Think Like A Programmer Lock -->
+        <div id="codeChallengeBox" class="challenge-box hidden">
+          <div class="challenge-badge">
+            <span>⚡ سلسلة «فكّر كمبرمج» — قفل الحماية</span>
+          </div>
+          <p class="challenge-prompt">
+            حتى تفتح الملف السري، كمّل السطر الناقص بالكود 👇
+          </p>
+
+          <pre class="code-snippet mono" dir="ltr"><code><span class="c-comment"># protocol_2027.py — University of Baghdad (AIS)</span>
+<span class="c-kw">def</span> <span class="c-fn">unlock_birthday_gift</span>(builder):
+    highlights = [<span class="c-str">"NASA Space Apps #3"</span>, <span class="c-str">"Barmej Hub"</span>, <span class="c-str">"TAA Studio"</span>, <span class="c-str">"Threshold #5"</span>]
+    <span class="c-kw">if</span> builder.handle == <span class="c-str">"@a_iqi202"</span> <span class="c-kw">and</span> today == <span class="c-str">"BIRTHDAY"</span>:
+        <span class="c-kw">return</span> <span class="c-slot">???</span></code></pre>
+
+          <div class="challenge-options" dir="ltr">
+            <button class="opt-btn mono" data-opt="sleep" type="button">
+              <span class="opt-key">A</span>
+              <span class="opt-code">sleep(hours=8)</span>
+            </button>
+            <button class="opt-btn mono" data-opt="legend" type="button">
+              <span class="opt-key">B</span>
+              <span class="opt-code">LevelUp(year=2027, mode="LEGEND")</span>
+            </button>
+            <button class="opt-btn mono" data-opt="later" type="button">
+              <span class="opt-key">C</span>
+              <span class="opt-code">fix_bugs_tomorrow()</span>
+            </button>
+          </div>
+
+          <div id="challengeFeedback" class="challenge-feedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <p class="terminal-hint">
+      🎧 نصيحة: افتح الصوت حتى تعيش التجربة كاملة!
+    </p>
+  </main>
+
+  <!-- =========================================================
+       STAGE 2: PLAYABLE MINI-GAME — ABYSSHEART: BAGHDAD PROTOCOL
+       ========================================================= -->
+  <section id="stageGame" class="stage">
+    <div class="game-wrapper">
+      <!-- Briefing overlay before starting -->
+      <div id="gameBriefing" class="game-overlay">
+        <div class="briefing-card">
+          <div class="briefing-tag mono">MISSION 02 // GODOT-STYLE MINI ARCADE</div>
+          <h1 class="briefing-title">
+            <span class="crimson-glow">ABYSSHEART</span>: بوابة 2027
+          </h1>
+          <p class="briefing-desc">
+            بوابة هدية يوم ميلادك محاصرة بـ <strong>Bugs</strong> و <strong>RL Creepers</strong> و <strong>Deadlines</strong> فوق برج جامعة بغداد!
+            حاربهم، اجمع تطويرات <strong>Flutter / Arduino / NASA</strong>، واهزم الزعيم الأخير حتى تنفتح المفاجأة!
+          </p>
+
+          <div class="controls-grid">
+            <div class="ctrl-item">
+              <span class="ctrl-icon">👆</span>
+              <div>
+                <strong>الموبايل / الماوس</strong>
+                <span>اسحب بإصبعك أو بالماوس للحركة (الإطلاق تلقائي!)</span>
+              </div>
+            </div>
+            <div class="ctrl-item">
+              <span class="ctrl-icon">⌨️</span>
+              <div>
+                <strong>الكيبورد</strong>
+                <span>الأسهم أو WASD للحركة + Space لضربة الـ Pulse</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="briefing-actions">
+            <button id="startGameBtn" class="btn-primary glow-cyan" type="button">
+              <span>🚀 ابدأ المهمة الآن</span>
+            </button>
+            <button id="skipGameBtn" class="btn-ghost" type="button">
+              تخطي اللعبة ومشاهدة التهنئة مباشرة ⏭️
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- In-Game Top HUD -->
+      <div class="game-hud" dir="ltr">
+        <div class="ghud-group">
+          <div class="ghud-label">HP</div>
+          <div class="bar-track hp-track">
+            <div id="hudHpFill" class="bar-fill hp-fill" style="width: 100%"></div>
+          </div>
+        </div>
+
+        <div class="ghud-center">
+          <div id="hudPhaseLabel" class="ghud-phase">WAVE 1 // BAGHDAD SKY</div>
+          <div class="bar-track prog-track">
+            <div id="hudProgFill" class="bar-fill prog-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="ghud-group right">
+          <div class="ghud-label">SCORE</div>
+          <div id="hudScore" class="ghud-score mono">0000</div>
+        </div>
+      </div>
+
+      <!-- Boss Warning Banner -->
+      <div id="bossBanner" class="boss-banner hidden">
+        <div class="boss-banner-inner">
+          <span class="mono">⚠️ WARNING // BOSS DETECTED</span>
+          <h2>قلب الهاوية: THE FINAL 2026 BUG</h2>
+        </div>
+      </div>
+
+      <!-- Canvas Arena -->
+      <canvas id="gameCanvas"></canvas>
+
+      <!-- Bottom Game Controls (Pulse Power + Quick Skip) -->
+      <div class="game-bottom-bar">
+        <button id="pulseBtn" class="pulse-btn ready" type="button">
+          <span class="pulse-btn-icon">⚡</span>
+          <span>CODE PULSE</span>
+          <span id="pulseCooldownText" class="mono">READY</span>
+        </button>
+
+        <div id="activeBuffBadge" class="buff-badge hidden mono">⚡ FLUTTER TRIPLE SHOT</div>
+
+        <button id="inGameSkipBtn" class="mini-skip-btn" type="button">تخطي ⏭️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 3: GRAND BIRTHDAY CELEBRATION HUB
+       ========================================================= -->
+  <section id="stageCelebrate" class="stage">
+    <div class="celebrate-container">
+      <!-- HERO SECTION -->
+      <section class="hero-card reveal-up">
+        <div class="hero-pill mono" dir="ltr">
+          <span class="gold-dot"></span>
+          <span id="heroLevelPill">LEVEL UP // EDITION 2027</span>
+        </div>
+
+        <div class="avatar-stage">
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+          <div class="avatar-frame">
+            <img id="heroAvatar" src="assets/ahm.jpg" alt="أيهم حمّاد" />
+          </div>
+          <div class="avatar-crown" aria-hidden="true">👑</div>
+          <div id="ageBadge" class="age-badge mono hidden">LVL 21</div>
+        </div>
+
+        <h1 class="hero-title">
+          كل عام وأنت بخير يا <span class="gradient-text" id="heroName">أيهم</span>! 🎉
+        </h1>
+        <p class="hero-sub mono" dir="ltr">
+          AYHAM HAMMAD • @a_iqi202 • BUILDER &amp; DOCUMENTER 🛠️
+        </p>
+        <p class="hero-tagline">
+          اليوم مو يوم عادي… اليوم يوم ميلاد مبرمج ومطوّر ألعاب يصنع الفرق من قلب بغداد للعالم!
+        </p>
+
+        <div class="hero-quick-actions">
+          <button id="fireworksBtn" class="btn-primary glow-gold" type="button">
+            🎆 أطلق الألعاب النارية!
+          </button>
+          <button id="musicBtn" class="btn-secondary" type="button">
+            🎵 شغّل لحن يوم الميلاد
+          </button>
+          <button id="replayGameBtn" class="btn-ghost" type="button">
+            🕹️ العب المهمة مرة ثانية
+          </button>
+        </div>
+
+        <div id="gameScoreBanner" class="score-banner hidden mono" dir="ltr">
+          🏆 MISSION CLEARED • SCORE: <span id="finalGameScore">0</span> PTS
+        </div>
+      </section>
+
+      <!-- INTERACTIVE BIRTHDAY CAKE SECTION -->
+      <section class="glass-section cake-section reveal-up" id="cakeSection">
+        <div class="section-head">
+          <span class="section-kicker mono">INTERACTIVE RITUAL // MAKE A WISH</span>
+          <h2>تمنّى أمنية لسنة 2027… واطفي الشموع! 🎂</h2>
+          <p>تقدر تنفخ مباشرة بمايكروفون جهازك، أو تضغط على الزر لإطفاء الشموع ✨</p>
+        </div>
+
+        <div class="cake-stage" id="cakeStage" title="اضغط لإطفاء الشموع">
+          <div class="cake-glow"></div>
+
+          <!-- Candles -->
+          <div class="candles-row" id="candlesRow">
+            <div class="candle"><div class="flame"></div><div class="smoke"></div><div class="wick"></div><div class="wax c1"></div></div>
+            <div class="candle"><div class="flame"></div><div class="smoke"></div><div class="wick"></div><div class="wax c2"></div></div>
+            <div class="candle tall"><div class="flame"></div><div class="smoke"></div><div class="wick"></div><div class="wax c3"></div></div>
+            <div class="candle"><div class="flame"></div><div class="smoke"></div><div class="wick"></div><div class="wax c4"></div></div>
+            <div class="candle"><div class="flame"></div><div class="smoke"></div><div class="wick"></div><div class="wax c5"></div></div>
+          </div>
+
+          <!-- Coder Cake Layers -->
+          <div class="cake-body">
+            <div class="cake-top-icing">
+              <span class="drip d1"></span><span class="drip d2"></span><span class="drip d3"></span>
+              <span class="drip d4"></span><span class="drip d5"></span><span class="drip d6"></span>
+            </div>
+            <div class="cake-tier tier-top">
+              <span class="cake-code mono" dir="ltr">&lt;AYHAM /&gt;</span>
+            </div>
+            <div class="cake-tier tier-bottom">
+              <span class="cake-sub mono" dir="ltr">BUILD • DOCUMENT • LEVEL UP</span>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+        </div>
+
+        <!-- Mic Blow Meter -->
+        <div id="micMeterWrap" class="mic-meter-wrap hidden">
+          <span class="mono">🎤 انـفـخ قـوي بالـمـايـك!</span>
+          <div class="mic-bar-track">
+            <div id="micBarFill" class="mic-bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="cake-actions">
+          <button id="micBlowBtn" class="btn-primary glow-cyan" type="button">
+            🎤 اطفي الشموع بالمايكروفون
+          </button>
+          <button id="tapBlowBtn" class="btn-secondary" type="button">
+            💨 اطفي الشموع بالضغط
+          </button>
+          <button id="relightBtn" class="btn-ghost hidden" type="button">
+            🔥 أشعل الشموع من جديد
+          </button>
+        </div>
+
+        <div id="wishMessage" class="wish-message hidden">
+          ✨ انطفت الشموع! أمنية الـ 20 سنة انرسلت للسيرفر: نعدّي المرحلة الثانية ونتخرّج بأعلى نجاح، وبعدها السفر وتحقيق كل أحلامك برّه! 🎓✈️🎂
+        </div>
+      </section>
+
+      <!-- PERSONAL LETTER SECTION -->
+      <section class="glass-section letter-section reveal-up" id="letterSection">
+        <div class="section-head">
+          <span class="section-kicker mono">DECRYPTED MESSAGE // PERSONAL VAULT</span>
+          <h2 id="letterTitle">رسالة من القلب إلى أسطورة الكود والألعاب 🛠️🎮</h2>
+        </div>
+
+        <div class="letter-envelope" id="letterCard">
+          <div class="letter-corner tl"></div>
+          <div class="letter-corner tr"></div>
+          <div class="letter-corner bl"></div>
+          <div class="letter-corner br"></div>
+
+          <div id="letterBody" class="letter-body"></div>
+
+          <blockquote id="letterQuote" class="letter-quote mono" dir="ltr"></blockquote>
+
+          <div class="letter-signature">
+            <span class="sig-label">مع كل المحبة والتقدير،</span>
+            <strong id="senderNameEl" class="sig-name"></strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- RPG PLAYER STATS SECTION -->
+      <section class="glass-section stats-section reveal-up">
+        <div class="section-head">
+          <span class="section-kicker mono">PLAYER PROFILE // CHARACTER SHEET</span>
+          <h2>إحصائيات الأسطورة (RPG Stats) ⚡</h2>
+          <p>تقييم حقيقي مبني على مسيرتك ومشاريعك لحد اليوم</p>
+        </div>
+
+        <div id="statsList" class="stats-grid"></div>
+      </section>
+
+      <!-- ACHIEVEMENTS UNLOCKED GRID -->
+      <section class="glass-section achievements-section reveal-up">
+        <div class="section-head">
+          <span class="section-kicker mono">TROPHY ROOM // ACHIEVEMENTS UNLOCKED</span>
+          <h2>إنجازات ترفع الراس 🏆</h2>
+          <p>لأنك «توثّق الطريق كامل»… جمعنالك أبرز محطاتك اللي تفتخر بيها</p>
+        </div>
+
+        <div id="achievementsGrid" class="achievements-grid"></div>
+      </section>
+
+      <!-- INSTAGRAM STORY CARD GENERATOR -->
+      <section class="glass-section story-section reveal-up">
+        <div class="story-box">
+          <div class="story-info">
+            <span class="section-kicker mono">INSTAGRAM STORY EXPORT • 1080×1920</span>
+            <h2>احفظ بطاقة يوم ميلادك <span style="white-space: nowrap;">للستوري! 📸</span></h2>
+            <p>
+              سوّينالك بطاقة RPG فخمة باسمك وصورتك وإنجازاتك (ومع سكورك باللعبة!) بجودة عالية جاهزة تنزلها ستوري أو تحتفظ بيها بـ <strong>Memories 2027</strong>.
+            </p>
+            <div class="story-actions">
+              <button id="downloadStoryBtn" class="btn-primary glow-gold" type="button">
+                ⬇️ تحميل بطاقة الستوري (PNG)
+              </button>
+              <button id="previewStoryBtn" class="btn-secondary" type="button">
+                👁️ معاينة البطاقة
+              </button>
+            </div>
+          </div>
+
+          <div class="story-preview-wrap">
+            <canvas id="storyPreviewCanvas" width="360" height="640"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="celebrate-footer">
+        <p>صُنع خصيصاً بكل حب واحترام لـ <strong>أيهم حمّاد (<span dir="ltr">@a_iqi202</span>)</strong> — 2027 🛠️🎮</p>
+        <p class="mono footer-code" dir="ltr">while (alive) { build(); document(); inspire(); }</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Scripts (Classic script order so it works both via HTTP and direct file open) -->
+  <script src="js/config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
